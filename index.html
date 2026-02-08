@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Chào mừng đến với trang web của Dung và Diệp</title>
+
+    <!-- Font tròn tròn -->
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Quicksand', sans-serif;
+            background-color: #fff0f3;
+        }
+
+        /* Header */
+        header {
+            background-color: #ffe5ec;
+            padding: 16px 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        header img {
+            width: 55px;
+            height: 55px;
+        }
+
+        header h1 {
+            margin: 0;
+            color: #8b3a62;
+            font-weight: 700;
+        }
+
+        /* Thanh menu tổng */
+nav {
+    background-color: #ffd6e0;
+}
+
+.menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.menu li {
+    position: relative;
+}
+
+.menu li a {
+    display: block;
+    padding: 14px 22px;
+    text-decoration: none;
+    color: #8b3a62;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+/* Hover menu chính */
+.menu li a:hover {
+    background-color: #ffedf1;
+    border-radius: 25px;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(255, 143, 171, 0.6);
+}
+
+/* Menu con */
+.submenu {
+    list-style: none;
+    display: none;
+    position: absolute;
+    top: 100%;                 /* sát menu cha */
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #ffedf1;
+    min-width: 190px;
+    padding: 8px 0;
+    border-radius: 18px;
+    box-shadow: 0 8px 18px rgba(255, 182, 193, 0.5);
+    z-index: 999;              /*  CHO PHÉP CLICK */
+}
+.dropdown:hover .submenu {
+    display: block;
+}
+.submenu li {
+    list-style: none;
+}
+.submenu li a {
+    display: block;
+    padding: 12px;
+    text-align: center;
+    cursor: pointer;
+}
+
+/* Hiện menu con */
+.dropdown:hover .submenu {
+    display: block;
+}
+
+        /* Nội dung 4 ô */
+        .container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            padding: 40px;
+        }
+
+        .box {
+        background-color: #ffedf1;
+        padding: 20px;
+        border-radius: 20px;
+        text-align: center;
+        color: #8b3a62;
+
+        /* VIỀN RÕ RÀNG */
+        border: 2.5px solid #d48ca3;
+
+        transition: all 0.3s ease;
+        }
+
+        .box:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 12px 25px rgba(212, 140, 163, 0.5);
+        border-color: #ff8fab;
+        }
+
+        .box img {
+            width: 100%;
+            border-radius: 15px;
+            margin-top: 10px;
+        }
+
+        /* Form góp ý */
+        .form-section {
+        background-color: #ffe5ec;
+        padding: 30px;
+        margin: 0 40px 40px;
+        border-radius: 20px;
+        color: #8b3a62;
+        }
+
+        .form-section h2 {
+        margin-bottom: 20px;
+        }
+
+        /* Ô nhập */
+        .form-section input,
+        .form-section textarea {
+        width: 33%;
+        padding: 10px;
+        margin: 10px 0;          /* nằm bên trái */
+        display: block;
+        border-radius: 12px;
+        border: 2px solid #d48ca3; /* viền đậm hơn */
+        font-family: 'Quicksand', sans-serif;
+        outline: none;
+        }
+
+        /* Focus cho đẹp */
+        .form-section input:focus,
+        .form-section textarea:focus {
+        border-color: #ff8fab;
+        }
+        /* Nút gửi */
+        .form-section button {
+        margin-top: 15px;
+        padding: 10px 28px;
+        border-radius: 25px;
+        border: none;
+        background-color: #f4acb7;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        }
+
+        /* Hover nút gửi */
+        .form-section button:hover {
+        background-color: #ff8fab;
+        transform: translateY(-3px);
+        box-shadow: 0 6px 15px rgba(255, 143, 171, 0.6);
+        }   
+
+        /* Footer */
+        .footer {
+    background-color: #ffe5ec;
+    padding: 20px 40px;
+    color: #8b3a62;
+}
+
+/* Khối người thực hiện */
+.author {
+    text-align: left;          /* sát lề trái */
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Chữ nổi nổi */
+.author p {
+    text-shadow: 1px 1px 2px rgba(255, 143, 171, 0.6);
+    transition: 0.3s;
+}
+
+/* Hover chữ */
+.author p:hover {
+    transform: translateX(5px);
+}
+
+    </style>
+</head>
+<script>
+function guiGopY() {
+    alert("Cảm ơn bạn đã ghé thăm trang web của chúng tôi");
+}
+</script>
+
+
+<body>
+
+<header>
+    <img src="dd.png" alt="Logo">
+    <h1>CÁC ĐỊA ĐIỂM DU LỊCH Ở GIA LAI</h1>
+</header>
+
+<!-- Thanh menu -->
+    <nav class="nav-bar">
+    <ul class="menu">
+        <li><a href="#home">Trang chủ</a></li>
+    
+
+        <li class="dropdown">
+            <a href="#hihi">Các địa điểm</a>
+            <ul class="submenu">
+                <li><a href="thac_phu_cuong.html">Thác Phú Cường</a></li>
+                <li><a href="bien_ho.html">Biển Hồ</a></li>
+                <li><a href="nui_lua.html">Núi lửa Chư Đăng Ya</a></li>
+            </ul>
+        </li>
+
+        <li><a href="lienhe.html">Liên hệ</a></li>
+        <li><a href="thanhvien.html">Thành viên nhóm</a></li>
+        <li><a href="gv.html">Giáo viên hướng dẫn</a></li>
+    </ul>
+</nav>
+
+<!-- 4 ô nội dung -->
+<div class="container">
+
+    <div class="box">
+        <h2>Giới thiệu về Gia Lai</h2>
+    <p>
+        Gia Lai là vùng đất cao nguyên đầy cuốn hút của Tây Nguyên, nơi hội tụ vẻ đẹp
+        hùng vĩ của thiên nhiên và chiều sâu văn hóa bản địa đặc sắc. Đặt chân đến Gia Lai,
+        du khách sẽ bị mê hoặc bởi những cao nguyên rộng lớn, bầu không khí trong lành,
+        rừng thông xanh ngút ngàn và những thác nước trắng xóa giữa núi rừng hoang sơ.
+    </p>
+
+    <p>
+        Biển Hồ Pleiku – “đôi mắt của phố núi” – mang vẻ đẹp yên bình, thơ mộng,
+        là điểm dừng chân lý tưởng cho những ai muốn tìm sự thư thái và lãng mạn.
+        Không chỉ có thiên nhiên, Gia Lai còn hấp dẫn bởi không gian văn hóa
+        cồng chiêng Tây Nguyên, các lễ hội truyền thống độc đáo và đời sống sinh hoạt
+        giàu bản sắc của đồng bào Jrai, Bahnar.
+    </p>
+
+    <p>
+        Bên cạnh đó, ẩm thực Gia Lai với phở khô, cơm lam, gà nướng, rượu cần…
+        mang hương vị mộc mạc nhưng khó quên. Với vẻ đẹp nguyên sơ, con người thân thiện
+        và những trải nghiệm đậm chất cao nguyên, Gia Lai hứa hẹn là điểm đến lý tưởng
+        cho những ai yêu khám phá và tìm hiểu văn hóa Tây Nguyên.
+    </p>
+    </div>
+
+    <div class="box">
+        <h2>Ảnh</h2>
+        <img src="gialai.jpg" alt="Gia Lai">
+    </div>
+
+    <div class="box">
+        <h2>Âm nhạc</h2>
+        <audio src="gialai.mp3" type="audio/mpeg" controls>
+                Trình duyệt của bạn không hỗ trợ thẻ audio.
+            </audio>
+    </div>
+
+    <div class="box">
+        <h2>Video</h2>
+        <video src="dulich.mp4" style="width: 50%; height: auto;" controls>
+                Trình duyệt của bạn không hỗ trợ thẻ audio.
+            </video>
+    </div>
+
+</div>
+
+<!-- Form -->
+<div class="form-section">
+    Họ và tên: <input type="text" >
+    Email: <input type="email" >
+    Bình luận: <textarea rows="4"> </textarea>
+    <button type="submit" onclick="guiGopY()">Nộp</button>  
+</p>
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="author">
+        <p>
+            👩‍🎓 <strong>Người thực hiện:</strong><br>
+            🌸 Nguyễn Thị Thùy Dung<br>
+            🌸 Nguyễn Thanh Diệp
+        </p>
+        <p>
+            📞 <strong>Liên hệ:</strong> 0395 836 759<br>
+            📧 <strong>Email:</strong> dungnguyenn9328@gmail.com, ntd22052008@gmail.com <br>
+            🏡 <strong>Địa chỉ:</strong> lớp 12A1, trường THPT số 2 Nguyễn Bỉnh Khiêm
+        
+        </p>
+    </div>
+</footer>
+
+ 
+</body>
+</html>
